@@ -564,6 +564,15 @@
       border:1px solid var(--line);
       background:var(--line);
     }
+    .case-grid.four-up{
+      grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+    .case-grid.four-up .demo-tile{
+      min-height:230px;
+    }
+    .case-grid.four-up .demo-tile img{
+      min-height:230px;
+    }
     .case-visual{
       min-height:138px;
       display:grid;
@@ -1046,6 +1055,7 @@
       .bio-role{font-size:17px}
       .bio-copy p{font-size:16px}
       .capability-strip,.experience-grid,.oss-grid,.timeline,.case-grid,.analysis-grid{grid-template-columns:1fr}
+      .case-grid.four-up{grid-template-columns:1fr}
       .section{padding:62px 0}
       .project-toggle{grid-template-columns:44px minmax(0,1fr) 20px;padding:16px}
       .project-icon{width:44px;height:44px}
@@ -1337,10 +1347,23 @@
               <span class="chev" aria-hidden="true">&#8964;</span>
             </button>
             <div class="project-body">
-              <div class="case-grid" aria-hidden="true">
-                <div class="case-visual"><svg width="94" height="70" viewBox="0 0 94 70" fill="none"><rect x="8" y="10" width="78" height="12" rx="4" stroke="#557f72" stroke-width="2"/><rect x="8" y="32" width="54" height="10" rx="3" fill="#557f72" opacity=".2"/><rect x="8" y="50" width="40" height="10" rx="3" fill="#557f72" opacity=".35"/></svg></div>
-                <div class="case-visual"><svg width="94" height="70" viewBox="0 0 94 70" fill="none"><rect x="14" y="8" width="66" height="54" rx="7" stroke="#2f4f4f" stroke-width="2"/><path d="M14 22H80" stroke="#2f4f4f"/><rect x="24" y="34" width="44" height="6" rx="3" fill="#2f4f4f" opacity=".25"/><rect x="24" y="47" width="30" height="6" rx="3" fill="#2f4f4f" opacity=".45"/></svg></div>
-                <div class="case-visual"><svg width="94" height="70" viewBox="0 0 94 70" fill="none"><path d="M47 5L78 20V45L47 65L16 45V20Z" stroke="#ba5f55" stroke-width="2"/><path d="M47 18L64 27V42L47 52L30 42V27Z" fill="#ba5f55" opacity=".18" stroke="#ba5f55" stroke-width="1.5"/></svg></div>
+              <div class="case-grid four-up">
+                <div class="demo-tile contain">
+                  <span class="demo-label">Workflow</span>
+                  <img src="assets/demos/mlsyskit-01-local-llm-workflow.png" alt="mlsyskit workflow for local LLM tracking, evaluation, guardrails, and reports">
+                </div>
+                <div class="demo-tile contain">
+                  <span class="demo-label">System</span>
+                  <img src="assets/demos/mlsyskit-02-system-overview.png" alt="mlsyskit system overview showing provider, tracker, dataset, guard, local SQLite database, and exports">
+                </div>
+                <div class="demo-tile contain">
+                  <span class="demo-label">Modules</span>
+                  <img src="assets/demos/mlsyskit-03-core-modules.png" alt="mlsyskit three core modules: tracker, dataset, and guard">
+                </div>
+                <div class="demo-tile contain">
+                  <span class="demo-label">Roadmap</span>
+                  <img src="assets/demos/mlsyskit-04-roadmap.png" alt="mlsyskit roadmap for local LLM tracking, evaluation, guardrails, and reporting">
+                </div>
               </div>
               <div class="case-copy">
                 <p>A privacy-first alternative for developers who want prompt tracing, dataset evaluation, and guardrails without sending their work to a hosted platform. Built around SQLite-backed local workflows and packaged for paid tiers.</p>
